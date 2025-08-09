@@ -16,17 +16,23 @@ const typeDefs = gql`
   }
 `;
 
+const mockHotels = [
+    { id: '1', name: 'test-hotel-1', city: 'Seoul', stars: 5 },
+    { id: '2', name: 'test-hotel-2', city: 'Busan', stars: 3 },
+    { id: '3', name: 'test-hotel-3', city: 'Daegu', stars: 4 },
+];
+
 const resolvers = {
-  Hotel: {
-    __resolveReference: async ({ id }) => {
-      // TODO: Реальный вызов к hotel-сервису или заглушка
+    Hotel: {
+        __resolveReference: async ({ id }) => {
+            return mockHotels.find(hotel => hotel.id === id);
+        },
     },
-  },
-  Query: {
-    hotelsByIds: async (_, { ids }) => {
-      // TODO: Заглушка или REST-запрос
+    Query: {
+        hotelsByIds: async (_, { ids }) => {
+            return mockHotels.filter(hotel => ids.includes(hotel.id));
+        },
     },
-  },
 };
 
 const server = new ApolloServer({
