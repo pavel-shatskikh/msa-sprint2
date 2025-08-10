@@ -1,0 +1,66 @@
+build  $ docker build -t $IMAGE_NAME:$IMAGE_TAG ./booking-service
+build  > #0 building with "default" instance using docker driver
+build  >
+build  > #1 [internal] load build definition from Dockerfile
+build  > #1 transferring dockerfile: 281B done
+build  > #1 DONE 0.0s
+build  >
+build  > #2 [internal] load metadata for docker.io/library/golang:1.21-alpine
+build  > #2 DONE 3.4s
+build  >
+build  > #3 [internal] load .dockerignore
+build  > #3 transferring context: 2B done
+build  > #3 DONE 0.0s
+build  >
+build  > #4 [internal] load build context
+build  > #4 transferring context: 878B done
+build  > #4 DONE 0.0s
+build  >
+build  > #5 [1/7] FROM docker.io/library/golang:1.21-alpine@sha256:2414035b086e3c42b99654c8b26e6f5b1b1598080d65fd03c7f499552ff4dc94
+build  > #5 resolve docker.io/library/golang:1.21-alpine@sha256:2414035b086e3c42b99654c8b26e6f5b1b1598080d65fd03c7f499552ff4dc94 done
+build  > #5 sha256:2414035b086e3c42b99654c8b26e6f5b1b1598080d65fd03c7f499552ff4dc94 10.30kB / 10.30kB done
+build  > #5 sha256:5bc6d0431a4fdc57fb24d437c177c5e02fde1d0585eeb4c5d483c1b65aebfb00 1.92kB / 1.92kB done
+build  > #5 sha256:2bbe4e7e4d4e0f6f1b6c7192f01b9c7099e921b9fe8eae0c5c939a1d257f7e81 2.10kB / 2.10kB done
+build  > #5 DONE 0.0s
+build  >
+build  > #6 [2/7] RUN apk add --no-cache curl
+build  > #6 0.096 fetch https://dl-cdn.alpinelinux.org/alpine/v3.20/main/aarch64/APKINDEX.tar.gz
+build  > #6 0.830 fetch https://dl-cdn.alpinelinux.org/alpine/v3.20/community/aarch64/APKINDEX.tar.gz
+build  > #6 1.194 (1/9) Installing brotli-libs (1.1.0-r2)
+build  > #6 5.026 (2/9) Installing c-ares (1.33.1-r0)
+build  > #6 5.237 (3/9) Installing libunistring (1.2-r0)
+build  > #6 5.479 (4/9) Installing libidn2 (2.3.7-r0)
+build  > #6 5.561 (5/9) Installing nghttp2-libs (1.62.1-r0)
+build  > #6 5.643 (6/9) Installing libpsl (0.21.5-r1)
+build  > #6 5.824 (7/9) Installing zstd-libs (1.5.6-r0)
+build  > #6 5.930 (8/9) Installing libcurl (8.12.1-r0)
+build  > #6 6.028 (9/9) Installing curl (8.12.1-r0)
+build  > #6 6.114 Executing busybox-1.36.1-r29.trigger
+build  > #6 6.119 OK: 15 MiB in 24 packages
+build  > #6 DONE 6.2s
+build  >
+build  > #7 [3/7] WORKDIR /app
+build  > #7 DONE 0.0s
+build  >
+build  > #8 [4/7] COPY main.go .
+build  > #8 DONE 0.0s
+build  >
+build  > #9 [5/7] COPY check-dns.sh .
+build  > #9 DONE 0.0s
+build  >
+build  > #10 [6/7] RUN chmod +x check-dns.sh
+build  > #10 DONE 0.1s
+build  >
+build  > #11 [7/7] RUN go build -o booking-service main.go
+build  > #11 DONE 8.2s
+build  >
+build  > #12 exporting to image
+build  > #12 exporting layers 0.1s done
+build  > #12 writing image sha256:3f015caa411502ef8e26fb069a88046be8ebcaaf0bb13751af412e883791fba1 done
+build  > #12 naming to docker.io/library/booking-service:latest
+build  > #12 naming to docker.io/library/booking-service:latest done
+build  > #12 DONE 0.1s
+build  >
+build  > View build details: docker-desktop://dashboard/build/default/default/ru2bhxcxp18s6bu8r5nars2k1
+build  finished in 19 s
+test   starting shell (test)

@@ -1,0 +1,208 @@
+2025-08-05 00:00:00.000 | 23:05:10 INFO: [core] original dial target is: "unix:///Users/pro/.docker/run/user-analytics.otlp.grpc.sock"
+2025-08-05 00:00:00.000 | 23:05:10 INFO: [core] [Channel #1]Channel created
+2025-08-05 00:00:00.000 | 23:05:10 INFO: [core] [Channel #1]parsed dial target is: resolver.Target{URL:url.URL{Scheme:"unix", Opaque:"", User:(*url.Userinfo)(nil), Host:"", Path:"/Users/pro/.docker/run/user-analytics.otlp.grpc.sock", RawPath:"", OmitHost:false, ForceQuery:false, RawQuery:"", Fragment:"", RawFragment:""}}
+2025-08-05 00:00:00.000 | 23:05:10 INFO: [core] [Channel #1]Channel authority set to "localhost"
+2025-08-05 00:00:00.000 | 23:05:10 INFO: [core] original dial target is: "unix:///Users/pro/.docker/run/user-analytics.otlp.grpc.sock"
+2025-08-05 00:00:00.000 | 23:05:10 INFO: [core] [Channel #2]Channel created
+2025-08-05 00:00:00.000 | 23:05:10 INFO: [core] [Channel #2]parsed dial target is: resolver.Target{URL:url.URL{Scheme:"unix", Opaque:"", User:(*url.Userinfo)(nil), Host:"", Path:"/Users/pro/.docker/run/user-analytics.otlp.grpc.sock", RawPath:"", OmitHost:false, ForceQuery:false, RawQuery:"", Fragment:"", RawFragment:""}}
+2025-08-05 00:00:00.000 | 23:05:10 INFO: [core] [Channel #2]Channel authority set to "localhost"
+2025-08-05 23:01:02.263 |
+2025-08-05 23:01:02.263 |   .   ____          _            __ _ _
+2025-08-05 23:01:02.263 |  /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+2025-08-05 23:01:02.263 | ( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+2025-08-05 23:01:02.263 |  \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+2025-08-05 23:01:02.263 |   '  |____| .__|_| |_|_| |_\__, | / / / /
+2025-08-05 23:01:02.263 |  =========|_|==============|___/=/_/_/_/
+2025-08-05 23:01:02.264 |  :: Spring Boot ::                (v3.2.5)
+2025-08-05 23:01:02.264 |
+2025-08-05 23:01:02.346 | 2025-08-05T20:01:02.345Z  INFO 1 --- [           main] c.hotelio.monolith.MonolithApplication   : Starting MonolithApplication v1.0.0 using Java 17.0.2 with PID 1 (/app/app.jar started by root in /app)
+2025-08-05 23:01:02.347 | 2025-08-05T20:01:02.346Z  INFO 1 --- [           main] c.hotelio.monolith.MonolithApplication   : No active profile set, falling back to 1 default profile: "default"
+2025-08-05 23:01:02.795 | 2025-08-05T20:01:02.794Z  INFO 1 --- [           main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-08-05 23:01:02.833 | 2025-08-05T20:01:02.833Z  INFO 1 --- [           main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 29 ms. Found 5 JPA repository interfaces.
+2025-08-05 23:01:03.133 | 2025-08-05T20:01:03.133Z  INFO 1 --- [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8080 (http)
+2025-08-05 23:01:03.143 | 2025-08-05T20:01:03.143Z  INFO 1 --- [           main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2025-08-05 23:01:03.143 | 2025-08-05T20:01:03.143Z  INFO 1 --- [           main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.20]
+2025-08-05 23:01:03.162 | 2025-08-05T20:01:03.162Z  INFO 1 --- [           main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2025-08-05 23:01:03.163 | 2025-08-05T20:01:03.162Z  INFO 1 --- [           main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 747 ms
+2025-08-05 23:01:03.247 | 2025-08-05T20:01:03.246Z  INFO 1 --- [           main] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2025-08-05 23:01:03.276 | 2025-08-05T20:01:03.275Z  INFO 1 --- [           main] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.4.4.Final
+2025-08-05 23:01:03.297 | 2025-08-05T20:01:03.296Z  INFO 1 --- [           main] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2025-08-05 23:01:03.418 | 2025-08-05T20:01:03.417Z  INFO 1 --- [           main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2025-08-05 23:01:03.432 | 2025-08-05T20:01:03.432Z  INFO 1 --- [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2025-08-05 23:01:03.541 | 2025-08-05T20:01:03.538Z  INFO 1 --- [           main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection org.postgresql.jdbc.PgConnection@47a3d56a
+2025-08-05 23:01:03.541 | 2025-08-05T20:01:03.539Z  INFO 1 --- [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2025-08-05 23:01:04.032 | 2025-08-05T20:01:04.031Z  INFO 1 --- [           main] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2025-08-05 23:01:04.038 | Hibernate: drop table if exists app_user cascade
+2025-08-05 23:01:04.040 | Hibernate: drop table if exists booking cascade
+2025-08-05 23:01:04.041 | Hibernate: drop table if exists hotel cascade
+2025-08-05 23:01:04.042 | Hibernate: drop table if exists promo_code cascade
+2025-08-05 23:01:04.043 | Hibernate: drop table if exists review cascade
+2025-08-05 23:01:04.047 | Hibernate: create table app_user (active boolean not null, blacklisted boolean not null, city varchar(255), email varchar(255), id varchar(255) not null, name varchar(255), status varchar(255), primary key (id))
+2025-08-05 23:01:04.050 | Hibernate: create table booking (discount_percent float(53), price float(53) not null, created_at timestamp(6) with time zone, id bigserial not null, hotel_id varchar(255), promo_code varchar(255), user_id varchar(255), primary key (id))
+2025-08-05 23:01:04.054 | Hibernate: create table hotel (fully_booked boolean not null, operational boolean not null, rating float(53) not null, description varchar(1000), city varchar(255), id varchar(255) not null, primary key (id))
+2025-08-05 23:01:04.057 | Hibernate: create table promo_code (discount float(53) not null, expired boolean not null, valid_until date, vip_only boolean not null, code varchar(255) not null, description varchar(255), primary key (code))
+2025-08-05 23:01:04.059 | Hibernate: create table review (created_at date, rating integer not null, text varchar(2000), hotel_id varchar(255), id varchar(255) not null, user_id varchar(255), primary key (id))
+2025-08-05 23:01:04.063 | 2025-08-05T20:01:04.063Z  INFO 1 --- [           main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-08-05 23:01:04.351 | 2025-08-05T20:01:04.351Z  INFO 1 --- [           main] com.hotelio.GrpcBookingService           : Using GRPC BookingService
+2025-08-05 23:01:04.382 | 2025-08-05T20:01:04.382Z  WARN 1 --- [           main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2025-08-05 23:01:04.594 | 2025-08-05T20:01:04.594Z  INFO 1 --- [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8080 (http) with context path ''
+2025-08-05 23:01:04.601 | 2025-08-05T20:01:04.600Z  INFO 1 --- [           main] c.hotelio.monolith.MonolithApplication   : Started MonolithApplication in 2.546 seconds (process running for 2.949)
+2025-08-05 23:01:04.602 | ➡️  BookingService beans:
+2025-08-05 23:01:04.603 |     - bookingService: class com.hotelio.monolith.service.BookingService
+2025-08-05 23:01:04.603 |     - grpcBookingService: class com.hotelio.GrpcBookingService
+2025-08-05 23:04:19.286 | 2025-08-05T20:04:19.286Z  INFO 1 --- [nio-8080-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-08-05 23:04:19.286 | 2025-08-05T20:04:19.286Z  INFO 1 --- [nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2025-08-05 23:04:19.287 | 2025-08-05T20:04:19.287Z  INFO 1 --- [nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 1 ms
+2025-08-05 23:04:19.334 | Hibernate: select au1_0.id,au1_0.active,au1_0.blacklisted,au1_0.city,au1_0.email,au1_0.name,au1_0.status from app_user au1_0 where au1_0.id=?
+2025-08-05 23:04:19.379 | Hibernate: select au1_0.id,au1_0.active,au1_0.blacklisted,au1_0.city,au1_0.email,au1_0.name,au1_0.status from app_user au1_0 where au1_0.id=?
+2025-08-05 23:04:19.390 | Hibernate: select au1_0.id,au1_0.active,au1_0.blacklisted,au1_0.city,au1_0.email,au1_0.name,au1_0.status from app_user au1_0 where au1_0.id=?
+2025-08-05 23:04:19.401 | Hibernate: select au1_0.id,au1_0.active,au1_0.blacklisted,au1_0.city,au1_0.email,au1_0.name,au1_0.status from app_user au1_0 where au1_0.id=?
+2025-08-05 23:04:19.412 | Hibernate: select au1_0.id,au1_0.active,au1_0.blacklisted,au1_0.city,au1_0.email,au1_0.name,au1_0.status from app_user au1_0 where au1_0.id=?
+2025-08-05 23:04:19.422 | Hibernate: select au1_0.id,au1_0.active,au1_0.blacklisted,au1_0.city,au1_0.email,au1_0.name,au1_0.status from app_user au1_0 where au1_0.id=?
+2025-08-05 23:04:19.431 | Hibernate: select au1_0.id,au1_0.active,au1_0.blacklisted,au1_0.city,au1_0.email,au1_0.name,au1_0.status from app_user au1_0 where au1_0.id=?
+2025-08-05 23:04:19.442 | Hibernate: select h1_0.id,h1_0.city,h1_0.description,h1_0.fully_booked,h1_0.operational,h1_0.rating from hotel h1_0 where h1_0.id=?
+2025-08-05 23:04:19.455 | Hibernate: select h1_0.id,h1_0.city,h1_0.description,h1_0.fully_booked,h1_0.operational,h1_0.rating from hotel h1_0 where h1_0.id=?
+2025-08-05 23:04:19.465 | Hibernate: select h1_0.id,h1_0.city,h1_0.description,h1_0.fully_booked,h1_0.operational,h1_0.rating from hotel h1_0 where h1_0.id=?
+2025-08-05 23:04:19.475 | Hibernate: select h1_0.id,h1_0.city,h1_0.description,h1_0.fully_booked,h1_0.operational,h1_0.rating from hotel h1_0 where h1_0.id=?
+2025-08-05 23:04:19.528 | Hibernate: select h1_0.id,h1_0.city,h1_0.description,h1_0.fully_booked,h1_0.operational,h1_0.rating from hotel h1_0 where h1_0.city=?
+2025-08-05 23:04:19.543 | Hibernate: select h1_0.id,h1_0.city,h1_0.description,h1_0.fully_booked,h1_0.operational,h1_0.rating from hotel h1_0 where h1_0.city=? order by h1_0.rating desc
+2025-08-05 23:04:19.556 | Hibernate: select r1_0.id,r1_0.created_at,r1_0.hotel_id,r1_0.rating,r1_0.text,r1_0.user_id from review r1_0 where r1_0.hotel_id=?
+2025-08-05 23:04:19.570 | Hibernate: select r1_0.id,r1_0.created_at,r1_0.hotel_id,r1_0.rating,r1_0.text,r1_0.user_id from review r1_0 where r1_0.hotel_id=?
+2025-08-05 23:04:19.583 | Hibernate: select r1_0.id,r1_0.created_at,r1_0.hotel_id,r1_0.rating,r1_0.text,r1_0.user_id from review r1_0 where r1_0.hotel_id=?
+2025-08-05 23:04:19.593 | Hibernate: select pc1_0.code,pc1_0.description,pc1_0.discount,pc1_0.expired,pc1_0.valid_until,pc1_0.vip_only from promo_code pc1_0 where pc1_0.code=?
+2025-08-05 23:04:19.606 | Hibernate: select pc1_0.code,pc1_0.description,pc1_0.discount,pc1_0.expired,pc1_0.valid_until,pc1_0.vip_only from promo_code pc1_0 where pc1_0.code=?
+2025-08-05 23:04:19.616 | Hibernate: select pc1_0.code,pc1_0.description,pc1_0.discount,pc1_0.expired,pc1_0.valid_until,pc1_0.vip_only from promo_code pc1_0 where pc1_0.code=?
+2025-08-05 23:04:19.625 | Hibernate: select pc1_0.code,pc1_0.description,pc1_0.discount,pc1_0.expired,pc1_0.valid_until,pc1_0.vip_only from promo_code pc1_0 where pc1_0.code=?
+2025-08-05 23:04:19.637 | Hibernate: select pc1_0.code,pc1_0.description,pc1_0.discount,pc1_0.expired,pc1_0.valid_until,pc1_0.vip_only from promo_code pc1_0 where pc1_0.code=?
+2025-08-05 23:04:19.647 | Hibernate: select au1_0.id,au1_0.active,au1_0.blacklisted,au1_0.city,au1_0.email,au1_0.name,au1_0.status from app_user au1_0 where au1_0.id=?
+2025-08-05 23:04:19.649 | Hibernate: select pc1_0.code,pc1_0.description,pc1_0.discount,pc1_0.expired,pc1_0.valid_until,pc1_0.vip_only from promo_code pc1_0 where pc1_0.code=?
+2025-08-05 23:04:19.674 | 2025-08-05T20:04:19.671Z ERROR 1 --- [nio-8080-exec-5] o.a.c.c.C.[.[.[/].[dispatcherServlet]    : Servlet.service() for servlet [dispatcherServlet] in context with path [] threw exception [Request processing failed: java.lang.NullPointerException] with root cause
+2025-08-05 23:04:19.674 |
+2025-08-05 23:04:19.674 | java.lang.NullPointerException: null
+2025-08-05 23:04:19.674 | 	at com.hotelio.proto.booking.BookingListRequest$Builder.setUserId(BookingListRequest.java:457) ~[p-o-y-1.0.0.jar!/:na]
+2025-08-05 23:04:19.674 | 	at com.hotelio.GrpcBookingService.listAll(GrpcBookingService.java:26) ~[p-o-y-1.0.0.jar!/:na]
+2025-08-05 23:04:19.674 | 	at com.hotelio.monolith.controller.BookingController.listBookings(BookingController.java:23) ~[!/:1.0.0]
+2025-08-05 23:04:19.674 | 	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method) ~[na:na]
+2025-08-05 23:04:19.674 | 	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77) ~[na:na]
+2025-08-05 23:04:19.674 | 	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43) ~[na:na]
+2025-08-05 23:04:19.674 | 	at java.base/java.lang.reflect.Method.invoke(Method.java:568) ~[na:na]
+2025-08-05 23:04:19.674 | 	at org.springframework.web.method.support.InvocableHandlerMethod.doInvoke(InvocableHandlerMethod.java:255) ~[spring-web-6.1.6.jar!/:6.1.6]
+2025-08-05 23:04:19.674 | 	at org.springframework.web.method.support.InvocableHandlerMethod.invokeForRequest(InvocableHandlerMethod.java:188) ~[spring-web-6.1.6.jar!/:6.1.6]
+2025-08-05 23:04:19.674 | 	at org.springframework.web.servlet.mvc.method.annotation.ServletInvocableHandlerMethod.invokeAndHandle(ServletInvocableHandlerMethod.java:118) ~[spring-webmvc-6.1.6.jar!/:6.1.6]
+2025-08-05 23:04:19.674 | 	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.invokeHandlerMethod(RequestMappingHandlerAdapter.java:926) ~[spring-webmvc-6.1.6.jar!/:6.1.6]
+2025-08-05 23:04:19.674 | 	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.handleInternal(RequestMappingHandlerAdapter.java:831) ~[spring-webmvc-6.1.6.jar!/:6.1.6]
+2025-08-05 23:04:19.674 | 	at org.springframework.web.servlet.mvc.method.AbstractHandlerMethodAdapter.handle(AbstractHandlerMethodAdapter.java:87) ~[spring-webmvc-6.1.6.jar!/:6.1.6]
+2025-08-05 23:04:19.674 | 	at org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:1089) ~[spring-webmvc-6.1.6.jar!/:6.1.6]
+2025-08-05 23:04:19.674 | 	at org.springframework.web.servlet.DispatcherServlet.doService(DispatcherServlet.java:979) ~[spring-webmvc-6.1.6.jar!/:6.1.6]
+2025-08-05 23:04:19.674 | 	at org.springframework.web.servlet.FrameworkServlet.processRequest(FrameworkServlet.java:1014) ~[spring-webmvc-6.1.6.jar!/:6.1.6]
+2025-08-05 23:04:19.674 | 	at org.springframework.web.servlet.FrameworkServlet.doGet(FrameworkServlet.java:903) ~[spring-webmvc-6.1.6.jar!/:6.1.6]
+2025-08-05 23:04:19.674 | 	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:564) ~[tomcat-embed-core-10.1.20.jar!/:na]
+2025-08-05 23:04:19.674 | 	at org.springframework.web.servlet.FrameworkServlet.service(FrameworkServlet.java:885) ~[spring-webmvc-6.1.6.jar!/:6.1.6]
+2025-08-05 23:04:19.674 | 	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:658) ~[tomcat-embed-core-10.1.20.jar!/:na]
+2025-08-05 23:04:19.674 | 	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:206) ~[tomcat-embed-core-10.1.20.jar!/:na]
+2025-08-05 23:04:19.674 | 	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:150) ~[tomcat-embed-core-10.1.20.jar!/:na]
+2025-08-05 23:04:19.674 | 	at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:51) ~[tomcat-embed-websocket-10.1.20.jar!/:na]
+2025-08-05 23:04:19.674 | 	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:175) ~[tomcat-embed-core-10.1.20.jar!/:na]
+2025-08-05 23:04:19.674 | 	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:150) ~[tomcat-embed-core-10.1.20.jar!/:na]
+2025-08-05 23:04:19.674 | 	at org.springframework.web.filter.RequestContextFilter.doFilterInternal(RequestContextFilter.java:100) ~[spring-web-6.1.6.jar!/:6.1.6]
+2025-08-05 23:04:19.674 | 	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-6.1.6.jar!/:6.1.6]
+2025-08-05 23:04:19.674 | 	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:175) ~[tomcat-embed-core-10.1.20.jar!/:na]
+2025-08-05 23:04:19.674 | 	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:150) ~[tomcat-embed-core-10.1.20.jar!/:na]
+2025-08-05 23:04:19.674 | 	at org.springframework.web.filter.FormContentFilter.doFilterInternal(FormContentFilter.java:93) ~[spring-web-6.1.6.jar!/:6.1.6]
+2025-08-05 23:04:19.674 | 	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-6.1.6.jar!/:6.1.6]
+2025-08-05 23:04:19.674 | 	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:175) ~[tomcat-embed-core-10.1.20.jar!/:na]
+2025-08-05 23:04:19.674 | 	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:150) ~[tomcat-embed-core-10.1.20.jar!/:na]
+2025-08-05 23:04:19.674 | 	at org.springframework.web.filter.CharacterEncodingFilter.doFilterInternal(CharacterEncodingFilter.java:201) ~[spring-web-6.1.6.jar!/:6.1.6]
+2025-08-05 23:04:19.674 | 	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-6.1.6.jar!/:6.1.6]
+2025-08-05 23:04:19.674 | 	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:175) ~[tomcat-embed-core-10.1.20.jar!/:na]
+2025-08-05 23:04:19.674 | 	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:150) ~[tomcat-embed-core-10.1.20.jar!/:na]
+2025-08-05 23:04:19.674 | 	at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:167) ~[tomcat-embed-core-10.1.20.jar!/:na]
+2025-08-05 23:04:19.674 | 	at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:90) ~[tomcat-embed-core-10.1.20.jar!/:na]
+2025-08-05 23:04:19.674 | 	at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:482) ~[tomcat-embed-core-10.1.20.jar!/:na]
+2025-08-05 23:04:19.674 | 	at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:115) ~[tomcat-embed-core-10.1.20.jar!/:na]
+2025-08-05 23:04:19.674 | 	at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:93) ~[tomcat-embed-core-10.1.20.jar!/:na]
+2025-08-05 23:04:19.674 | 	at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:74) ~[tomcat-embed-core-10.1.20.jar!/:na]
+2025-08-05 23:04:19.674 | 	at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:344) ~[tomcat-embed-core-10.1.20.jar!/:na]
+2025-08-05 23:04:19.674 | 	at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:391) ~[tomcat-embed-core-10.1.20.jar!/:na]
+2025-08-05 23:04:19.674 | 	at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63) ~[tomcat-embed-core-10.1.20.jar!/:na]
+2025-08-05 23:04:19.674 | 	at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:896) ~[tomcat-embed-core-10.1.20.jar!/:na]
+2025-08-05 23:04:19.674 | 	at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1736) ~[tomcat-embed-core-10.1.20.jar!/:na]
+2025-08-05 23:04:19.674 | 	at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52) ~[tomcat-embed-core-10.1.20.jar!/:na]
+2025-08-05 23:04:19.674 | 	at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1191) ~[tomcat-embed-core-10.1.20.jar!/:na]
+2025-08-05 23:04:19.674 | 	at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:659) ~[tomcat-embed-core-10.1.20.jar!/:na]
+2025-08-05 23:04:19.674 | 	at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:63) ~[tomcat-embed-core-10.1.20.jar!/:na]
+2025-08-05 23:04:19.674 | 	at java.base/java.lang.Thread.run(Thread.java:833) ~[na:na]
+2025-08-05 23:04:19.674 |
+2025-08-05 00:00:00.000 | 23:05:15 INFO: [core] [Channel #2]Resolver state updated: {
+2025-08-05 23:05:15.195 |   "Addresses": [
+2025-08-05 23:05:15.195 |     {
+2025-08-05 23:05:15.195 |       "Addr": "/Users/pro/.docker/run/user-analytics.otlp.grpc.sock",
+2025-08-05 23:05:15.195 |       "ServerName": "",
+2025-08-05 23:05:15.195 |       "Attributes": {
+2025-08-05 23:05:15.195 |         "\u003c%!p(networktype.keyType=grpc.internal.transport.networktype)\u003e": "unix"
+2025-08-05 23:05:15.195 |       },
+2025-08-05 23:05:15.195 |       "BalancerAttributes": null,
+2025-08-05 23:05:15.195 |       "Metadata": null
+2025-08-05 23:05:15.195 |     }
+2025-08-05 23:05:15.195 |   ],
+2025-08-05 23:05:15.195 |   "Endpoints": [
+2025-08-05 23:05:15.195 |     {
+2025-08-05 23:05:15.195 |       "Addresses": [
+2025-08-05 23:05:15.195 |         {
+2025-08-05 23:05:15.195 |           "Addr": "/Users/pro/.docker/run/user-analytics.otlp.grpc.sock",
+2025-08-05 23:05:15.195 |           "ServerName": "",
+2025-08-05 23:05:15.195 |           "Attributes": {
+2025-08-05 23:05:15.195 |             "\u003c%!p(networktype.keyType=grpc.internal.transport.networktype)\u003e": "unix"
+2025-08-05 23:05:15.195 |           },
+2025-08-05 23:05:15.195 |           "BalancerAttributes": null,
+2025-08-05 23:05:15.195 |           "Metadata": null
+2025-08-05 23:05:15.195 |         }
+2025-08-05 23:05:15.195 |       ],
+2025-08-05 23:05:15.195 |       "Attributes": null
+2025-08-05 23:05:15.195 |     }
+2025-08-05 23:05:15.195 |   ],
+2025-08-05 23:05:15.195 |   "ServiceConfig": null,
+2025-08-05 23:05:15.195 |   "Attributes": null
+2025-08-05 23:05:15.195 | } (resolver returned new addresses)
+2025-08-05 00:00:00.000 | 23:05:15 INFO: [core] [Channel #2]Channel switches to new LB policy "pick_first"
+2025-08-05 00:00:00.000 | 23:05:15 INFO: [pick-first-leaf-lb] [pick-first-leaf-lb 0x140003bc1b0] Received new config {
+2025-08-05 23:05:15.196 |   "shuffleAddressList": false
+2025-08-05 23:05:15.196 | }, resolver state {
+2025-08-05 23:05:15.196 |   "Addresses": [
+2025-08-05 23:05:15.196 |     {
+2025-08-05 23:05:15.196 |       "Addr": "/Users/pro/.docker/run/user-analytics.otlp.grpc.sock",
+2025-08-05 23:05:15.196 |       "ServerName": "",
+2025-08-05 23:05:15.196 |       "Attributes": {
+2025-08-05 23:05:15.196 |         "\u003c%!p(networktype.keyType=grpc.internal.transport.networktype)\u003e": "unix"
+2025-08-05 23:05:15.196 |       },
+2025-08-05 23:05:15.196 |       "BalancerAttributes": null,
+2025-08-05 23:05:15.196 |       "Metadata": null
+2025-08-05 23:05:15.196 |     }
+2025-08-05 23:05:15.196 |   ],
+2025-08-05 23:05:15.196 |   "Endpoints": [
+2025-08-05 23:05:15.196 |     {
+2025-08-05 23:05:15.196 |       "Addresses": [
+2025-08-05 23:05:15.196 |         {
+2025-08-05 23:05:15.196 |           "Addr": "/Users/pro/.docker/run/user-analytics.otlp.grpc.sock",
+2025-08-05 23:05:15.196 |           "ServerName": "",
+2025-08-05 23:05:15.196 |           "Attributes": {
+2025-08-05 23:05:15.196 |             "\u003c%!p(networktype.keyType=grpc.internal.transport.networktype)\u003e": "unix"
+2025-08-05 23:05:15.196 |           },
+2025-08-05 23:05:15.196 |           "BalancerAttributes": null,
+2025-08-05 23:05:15.196 |           "Metadata": null
+2025-08-05 23:05:15.196 |         }
+2025-08-05 23:05:15.196 |       ],
+2025-08-05 23:05:15.196 |       "Attributes": null
+2025-08-05 23:05:15.196 |     }
+2025-08-05 23:05:15.196 |   ],
+2025-08-05 23:05:15.196 |   "ServiceConfig": null,
+2025-08-05 23:05:15.196 |   "Attributes": null
+2025-08-05 23:05:15.196 | }
+2025-08-05 00:00:00.000 | 23:05:15 INFO: [core] [Channel #2]Channel Connectivity change to CONNECTING
+2025-08-05 00:00:00.000 | 23:05:15 INFO: [core] [Channel #2 SubChannel #3]Subchannel created
+2025-08-05 00:00:00.000 | 23:05:15 INFO: [core] [Channel #2]Channel exiting idle mode
+2025-08-05 00:00:00.000 | 23:05:15 INFO: [core] [Channel #2 SubChannel #3]Subchannel Connectivity change to CONNECTING
+2025-08-05 00:00:00.000 | 23:05:15 INFO: [core] [Channel #2 SubChannel #3]Subchannel picks a new address "/Users/pro/.docker/run/user-analytics.otlp.grpc.sock" to connect
+2025-08-05 00:00:00.000 | 23:05:15 INFO: [core] [Channel #2 SubChannel #3]Subchannel Connectivity change to READY
+2025-08-05 00:00:00.000 | 23:05:15 INFO: [pick-first-leaf-lb] [pick-first-leaf-lb 0x140003bc1b0] SubConn 0x140004a6190 reported connectivity state READY and the health listener is disabled. Transitioning SubConn to READY.
+2025-08-05 00:00:00.000 | 23:05:15 INFO: [core] [Channel #2]Channel Connectivity change to READY

@@ -2,6 +2,7 @@ stages:
   - build
   - test
   - deploy
+  - tag
 
 variables:
   IMAGE_TAG: latest
@@ -10,14 +11,33 @@ variables:
 build:
   stage: build
   script:
-
+    - docker build -t $IMAGE_NAME:$IMAGE_TAG ./booking-service
 
 test:
   stage: test
   script:
+    - docker run -d --name $IMAGE_NAME -p 8080:8080 $IMAGE_NAME:$IMAGE_TAG
+    - sleep 3
+    - curl --fail http://localhost:8080/ping
+    - docker rm -f $IMAGE_NAME
 
-
-deploy:
+deploy_staging:
   stage: deploy
   script:
- 
+    - minikube image load $IMAGE_NAME:$IMAGE_TAG
+    - helm upgrade --install booking-staging ./helm/booking-service -f helm/booking-service/values-staging.yaml
+
+deploy_prod:
+  stage: deploy
+  when: manual
+  script:
+    - helm upgrade --install booking-prod ./helm/booking-service -f helm/booking-service/values-prod.yaml
+
+tag:
+  stage: tag
+  script:
+    - git tag "deploy-$(date +'%Y%m%d-%H%M%S')"
+    - git push --tags
+
+before_script:
+  - eval $(minikube docker-env)
